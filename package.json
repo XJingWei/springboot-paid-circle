@@ -1,0 +1,32 @@
+{
+  "name": "springboot-paid-circle",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "知识付费圈子与会员专栏开源示例，uni-app + Vue 3、Java Spring Boot 实现多圈子试读、模拟下单、会员开通与续期、订单幂等和服务端内容权限校验。适用于私域社群、知识社区和课程专栏小程序原型，不接入真实支付。",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:h5": "uni",
+    "build:h5": "uni build",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-5030420261029002",
+    "@dcloudio/uni-components": "3.0.0-5030420261029002",
+    "@dcloudio/uni-h5": "3.0.0-5030420261029002",
+    "@dcloudio/uni-mp-weixin": "3.0.0-5030420261029002",
+    "vue": "3.4.21",
+    "vue-i18n": "9.14.5"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "3.0.0-5030420261029002",
+    "@dcloudio/uni-stacktracey": "3.0.0-5030420261029002",
+    "@dcloudio/vite-plugin-uni": "3.0.0-5030420261029002",
+    "@dcloudio/types": "3.4.31",
+    "@vue/runtime-core": "3.4.21",
+    "rollup": "4.14.3",
+    "vite": "5.2.8"
+  }
+}
